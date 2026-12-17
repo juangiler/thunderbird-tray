@@ -40,6 +40,17 @@
   <content_rating type="oars-1.1"/>
 
   <releases>
+    <release version="0.3.1" date="2026-12-17">
+      <description>
+        <p>Settings window layout and spacing polish.</p>
+        <ul>
+          <li>Add page gutters, centered content and top/bottom padding</li>
+          <li>Pin the scrollbar to the right window edge</li>
+          <li>Render settings sections as darker rounded panels</li>
+          <li>Increase spacing between option rows</li>
+        </ul>
+      </description>
+    </release>
     <release version="0.0.3" date="2026-12-17">
       <description>
         <p>Modern Qt Quick settings window and appearance fixes.</p>
