@@ -40,6 +40,17 @@
   <content_rating type="oars-1.1"/>
 
   <releases>
+    <release version="0.0.3" date="2026-12-17">
+      <description>
+        <p>Modern Qt Quick settings window and appearance fixes.</p>
+        <ul>
+          <li>Replace Kirigami with Qt Quick Controls 2 and drop the KDE Frameworks build dependency</li>
+          <li>Make the settings page scrollbar always visible</li>
+          <li>Explain per-account badge color precedence and allow clearing an account color</li>
+          <li>Give each account an explicit color swatch, picker button and global-color reset</li>
+        </ul>
+      </description>
+    </release>
     <release version="0.0.2" date="2026-11-20">
       <description>
         <p>Tray icon badge and state indicator improvements.</p>
