@@ -12,7 +12,7 @@ settings one click away.
 
 ![C++20](https://img.shields.io/badge/C%2B%2B-20-00599C?logo=cplusplus&logoColor=white)
 ![Qt 6](https://img.shields.io/badge/Qt-6-41CD52?logo=qt&logoColor=white)
-![KDE Kirigami 6](https://img.shields.io/badge/KDE-Kirigami%206-1D99F3?logo=kde&logoColor=white)
+![Qt Quick Controls 2](https://img.shields.io/badge/Qt%20Quick-Controls%202-41CD52?logo=qt&logoColor=white)
 ![CMake](https://img.shields.io/badge/CMake-3.22%2B-064F8C?logo=cmake&logoColor=white)
 
 ---
@@ -32,7 +32,7 @@ settings one click away.
 <p align="center">
   <img src="resources/screenshots/settings-framed.png" width="480" alt="Thunderbird Tray settings window">
 </p>
-<p align="center"><sub>Real settings window in the light theme — Kirigami 6 / Breeze on KDE Plasma</sub></p>
+<p align="center"><sub>Settings window in the light theme — Qt Quick Controls 2 / Breeze on KDE Plasma</sub></p>
 
 ---
 
@@ -54,7 +54,7 @@ settings one click away.
 - Automatic detection of native, Flatpak, and Snap Thunderbird profiles/installations
 - Unread counts read in the background (UI never blocks)
 - Per-folder monitoring: choose exactly which folders are counted
-- Kirigami 6 settings window (General / Animation / Appearance / Account colors / Monitored folders)
+- Qt Quick Controls 2 settings window (General / Animation / Appearance / Account colors / Monitored folders)
 - Single instance, Wayland compatible (KDE Plasma primary target)
 
 ## Requirements
@@ -63,15 +63,14 @@ settings one click away.
 |---|---|
 | Compiler | C++20 (GCC 13+, Clang 16+) |
 | Build system | CMake ≥ 3.22 |
-| Qt | 6.6+ (Core, Gui, Qml, Quick, QuickControls2, Widgets, Network, DBus) |
-| KDE Frameworks | KF6 Kirigami, plus `kirigami-addons` (FormCard QML module, runtime) |
+| Qt | 6.6+ (Core, Gui, Qml, Quick, QuickControls2, Widgets, Network, DBus, Dialogs) |
 | Runtime | Modern Linux desktop; KDE Plasma 6 / Wayland (KWin) recommended |
 
 On Fedora/KDE:
 
 ```bash
 sudo dnf install cmake ninja-build gcc-c++ qt6-qtbase-devel qt6-qtdeclarative-devel \
-                 qt6-qttools-devel kf6-kirigami-devel kf6-kirigami-addons
+                 qt6-qttools-devel
 ```
 
 On Bazzite/Kinoite (immutable), install build dependencies in a toolbox/distrobox if they are not available on the host.
