@@ -20,10 +20,8 @@ set(CMAKE_INCLUDE_CURRENT_DIR ON)
 include(GNUInstallDirs)
 include(CTest)
 
-# Qt 6.6 is the first release that supports everything used here; Kirigami 6
-# requires Qt 6.6 or newer as well.
-find_package(Qt6 6.6 REQUIRED COMPONENTS Core Gui Qml Quick QuickControls2 Widgets Network DBus)
-find_package(KF6Kirigami REQUIRED)
+# Qt 6.6 is the first release that supports everything used here.
+find_package(Qt6 6.6 REQUIRED COMPONENTS Core Gui Qml Quick QuickControls2 QuickDialogs2 Widgets Network DBus)
 
 qt_standard_project_setup(REQUIRES 6.6)
 
@@ -71,10 +69,10 @@ target_link_libraries(thunderbird-tray PRIVATE
     Qt6::Qml
     Qt6::Quick
     Qt6::QuickControls2
+    Qt6::QuickDialogs2
     Qt6::Widgets
     Qt6::Network
     Qt6::DBus
-    KF6::Kirigami
 )
 
 set_target_properties(thunderbird-tray PROPERTIES
