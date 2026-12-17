@@ -37,22 +37,37 @@ ApplicationWindow {
         }
     }
 
+    readonly property int pageGutter: 28
+    readonly property int pageMaxWidth: 760
+    readonly property int pageVerticalPadding: 24
+
     ScrollView {
         id: scrollView
         anchors.fill: parent
         clip: true
-        leftPadding: 16
-        rightPadding: 16
         contentWidth: availableWidth
 
+        // Declaring ScrollBar.vertical replaces the style's scrollbar, so its
+        // placement must be set explicitly: pin it to the right window edge.
         ScrollBar.vertical: ScrollBar {
             objectName: "verticalScrollBar"
+            parent: scrollView
             policy: ScrollBar.AlwaysOn
+            width: implicitWidth
+            x: scrollView.mirrored ? 0 : scrollView.width - width
+            y: 0
+            height: scrollView.height
+            z: 1
         }
 
         ColumnLayout {
-            width: scrollView.availableWidth
+            x: Math.max(root.pageGutter, (scrollView.availableWidth - width) / 2)
+            width: Math.min(scrollView.availableWidth - 2 * root.pageGutter, root.pageMaxWidth)
             spacing: 12
+
+            Item {
+                Layout.preferredHeight: root.pageVerticalPadding
+            }
 
             Rectangle {
                 Layout.fillWidth: true
@@ -100,6 +115,10 @@ ApplicationWindow {
 
             SettingsCard {
                 Layout.fillWidth: true
+            }
+
+            Item {
+                Layout.preferredHeight: root.pageVerticalPadding
             }
         }
     }
