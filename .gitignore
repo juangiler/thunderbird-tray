@@ -54,3 +54,6 @@ flatpak-build/
 AGENTS.md
 .agents/
 *skills*
+
+# Local design notes
+.local.docs/

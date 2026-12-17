@@ -22,11 +22,9 @@ jobs:
       - name: Install dependencies
         run: |
           dnf -y install \
-            git gcc-c++ cmake ninja-build pkgconf-pkg-config extra-cmake-modules \
+            git gcc-c++ cmake ninja-build pkgconf-pkg-config \
             qt6-qtbase-devel qt6-qtdeclarative-devel qt6-qttools-devel \
-            qt6-qtbase-gui \
-            kf6-kirigami kf6-kirigami-devel \
-            kf6-kirigami-addons kf6-kirigami-addons-devel
+            qt6-qtbase-gui
           dnf clean all
 
       - name: Checkout
