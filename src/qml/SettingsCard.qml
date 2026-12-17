@@ -20,6 +20,10 @@ ColumnLayout {
         id: sysPalette
     }
 
+    // Section panels share the window background, slightly darkened so they
+    // read as separate surfaces without introducing a foreign color.
+    readonly property color cardColor: Qt.darker(sysPalette.window, 1.10)
+
     // ----------------------------------------------------------------- general
     Label {
         Layout.fillWidth: true
@@ -31,19 +35,17 @@ ColumnLayout {
 
     Rectangle {
         Layout.fillWidth: true
-        implicitHeight: generalCard.implicitHeight + 24
-        radius: 8
-        color: sysPalette.base
-        border.width: 1
-        border.color: sysPalette.mid
+        implicitHeight: generalCard.implicitHeight + 32
+        radius: 10
+        color: root.cardColor
 
         ColumnLayout {
             id: generalCard
             anchors.left: parent.left
             anchors.right: parent.right
             anchors.top: parent.top
-            anchors.margins: 12
-            spacing: 10
+            anchors.margins: 16
+            spacing: 16
 
             RowLayout {
                 Layout.fillWidth: true
@@ -308,19 +310,17 @@ ColumnLayout {
 
     Rectangle {
         Layout.fillWidth: true
-        implicitHeight: animationCard.implicitHeight + 24
-        radius: 8
-        color: sysPalette.base
-        border.width: 1
-        border.color: sysPalette.mid
+        implicitHeight: animationCard.implicitHeight + 32
+        radius: 10
+        color: root.cardColor
 
         ColumnLayout {
             id: animationCard
             anchors.left: parent.left
             anchors.right: parent.right
             anchors.top: parent.top
-            anchors.margins: 12
-            spacing: 10
+            anchors.margins: 16
+            spacing: 16
 
             RowLayout {
                 Layout.fillWidth: true
@@ -440,19 +440,17 @@ ColumnLayout {
 
     Rectangle {
         Layout.fillWidth: true
-        implicitHeight: appearanceCard.implicitHeight + 24
-        radius: 8
-        color: sysPalette.base
-        border.width: 1
-        border.color: sysPalette.mid
+        implicitHeight: appearanceCard.implicitHeight + 32
+        radius: 10
+        color: root.cardColor
 
         ColumnLayout {
             id: appearanceCard
             anchors.left: parent.left
             anchors.right: parent.right
             anchors.top: parent.top
-            anchors.margins: 12
-            spacing: 10
+            anchors.margins: 16
+            spacing: 16
 
             RowLayout {
                 Layout.fillWidth: true
@@ -692,19 +690,17 @@ ColumnLayout {
 
     Rectangle {
         Layout.fillWidth: true
-        implicitHeight: accountColorsCard.implicitHeight + 24
-        radius: 8
-        color: sysPalette.base
-        border.width: 1
-        border.color: sysPalette.mid
+        implicitHeight: accountColorsCard.implicitHeight + 32
+        radius: 10
+        color: root.cardColor
 
         ColumnLayout {
             id: accountColorsCard
             anchors.left: parent.left
             anchors.right: parent.right
             anchors.top: parent.top
-            anchors.margins: 12
-            spacing: 10
+            anchors.margins: 16
+            spacing: 16
 
             Label {
                 Layout.fillWidth: true
@@ -806,19 +802,17 @@ ColumnLayout {
 
     Rectangle {
         Layout.fillWidth: true
-        implicitHeight: foldersCard.implicitHeight + 24
-        radius: 8
-        color: sysPalette.base
-        border.width: 1
-        border.color: sysPalette.mid
+        implicitHeight: foldersCard.implicitHeight + 32
+        radius: 10
+        color: root.cardColor
 
         ColumnLayout {
             id: foldersCard
             anchors.left: parent.left
             anchors.right: parent.right
             anchors.top: parent.top
-            anchors.margins: 12
-            spacing: 10
+            anchors.margins: 16
+            spacing: 16
 
             Label {
                 Layout.fillWidth: true
